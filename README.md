@@ -44,13 +44,17 @@ O modelo de **Regressão Logística** obteve o melhor resultado:
 * **F1 Score:** 75%
 * **Precisão:** 85,71%
 
+<div align="center">
+
 Model | Precision | Recall | F1 Score | Accuracy
------ | --------- | ------ | -------- | --------
+----- | :-------: | :----: | :------: | :------:
 Logistic Regression | 0.8571 | 0.6667 | 0.7500 | 0.7333
 Random Forest | 0.7000 | 0.7778 | 0.7368 | 0.6667
 Prophet | 0.7692 | 0.5556 | 0.6452 | 0.6333
 KNN | 0.6316 | 0.6667 | 0.6486 | 0.5667
 XGBoost | 0.7222 | 0.7222 | 0.7222 | 0.6667
+
+</div>
 
 Matriz de confusão do melhor modelo
 
