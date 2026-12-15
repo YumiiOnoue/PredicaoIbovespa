@@ -71,7 +71,7 @@ Abaixo, a Matriz de Confusão do modelo vencedor, destacando a baixa taxa de Fal
 
 ```bash
 # Clone este repositório
-git clone [https://github.com//YumiiOnoue/PredicaoIbovespa.git](https://github.com//YumiiOnoue/PredicaoIbovespa.git)
+git clone https://github.com//YumiiOnoue/PredicaoIbovespa.git
 
 # Instale as dependências
 pip install -r requirements.txt
